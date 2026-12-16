@@ -1,0 +1,8 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="The Internet UI Automation Suite" verbose="1">
+    <test name="UI Automation Test Case">
+        <classes>
+            <class name="com.theinternet.tests.TheInternetUiTest"/>
+        </classes>
+    </test>
+</suite>
