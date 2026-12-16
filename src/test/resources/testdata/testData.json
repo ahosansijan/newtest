@@ -1,0 +1,85 @@
+{
+  "mainPage": {
+    "title": "The Internet",
+    "heading": "Welcome to the-internet"
+  },
+  "login": {
+    "invalidPasswordMessage": "Your password is invalid!",
+    "loginSuccessMessage": "You logged into a secure area!",
+    "logoutMessage": "You logged out of the secure area!"
+  },
+  "checkboxes": [
+    {
+      "number": 1,
+      "initiallyChecked": false
+    },
+    {
+      "number": 2,
+      "initiallyChecked": true
+    }
+  ],
+  "dropdown": {
+    "optionText": "Option 2",
+    "optionValue": "2",
+    "disabledOptionText": "Please select an option"
+  },
+  "addRemoveElements": {
+    "addCount": 5,
+    "deleteCount": 2
+  },
+  "dynamicLoading": {
+    "resultText": "Hello World!"
+  },
+  "dynamicControls": {
+    "removedMessage": "It's gone!",
+    "enabledMessage": "It's enabled!",
+    "inputText": "Selenium"
+  },
+  "javaScriptAlerts": {
+    "alertText": "I am a JS Alert",
+    "alertResult": "You successfully clicked an alert",
+    "confirmText": "I am a JS Confirm",
+    "confirmCancelResult": "You clicked: Cancel",
+    "promptInput": "Selenium",
+    "promptResultTemplate": "You entered: %s"
+  },
+  "nestedFrames": {
+    "middleFrameText": "MIDDLE",
+    "bottomFrameText": "BOTTOM"
+  },
+  "windows": {
+    "originalHeading": "Opening a new window",
+    "newWindowHeading": "New Window",
+    "tabsAfterOpening": 2,
+    "tabsAfterClosing": 1
+  },
+  "hovers": {
+    "avatarNumber": 1,
+    "captionName": "name: user1",
+    "profileLinkText": "View profile"
+  },
+  "dragAndDrop": {
+    "initialOrder": ["A", "B"]
+  },
+  "keyPresses": {
+    "keys": ["ESCAPE", "TAB"],
+    "resultTemplate": "You entered: %s"
+  },
+  "tables": {
+    "sortColumn": "LAST_NAME",
+    "lastName": "Conway",
+    "firstName": "Tim",
+    "email": "tconway@earthlink.net",
+    "due": "$50.00",
+    "sortedLastNames": ["Bach", "Conway", "Doe", "Smith"]
+  },
+  "fileUpload": {
+    "fileName": "test_upload.txt",
+    "uploadedHeading": "File Uploaded!"
+  },
+  "brokenImages": {
+    "totalImages": 3,
+    "brokenImages": 2,
+    "screenshotName": "broken_images"
+  }
+}
