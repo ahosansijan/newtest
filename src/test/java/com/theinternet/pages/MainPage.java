@@ -29,7 +29,7 @@ public class MainPage extends BasePage {
     }
 
     public void clickNavigationLink(MainPageNavigation navigation) {
-        clickAndWaitForPageLoad(getNavigationLink(navigation));
+        getNavigationLink(navigation).click();
     }
 
     private ILink getNavigationLink(MainPageNavigation navigation) {

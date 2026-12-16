@@ -2,7 +2,6 @@ package com.theinternet.pages;
 
 import aquality.selenium.browser.AqualityServices;
 import aquality.selenium.browser.Browser;
-import aquality.selenium.elements.interfaces.IElement;
 import aquality.selenium.forms.Form;
 import com.theinternet.constants.PagePath;
 import com.theinternet.utils.EnvDataReader;
@@ -31,11 +30,6 @@ public abstract class BasePage extends Form {
 
     public String getTitle() {
         return getBrowser().getDriver().getTitle();
-    }
-
-    protected void clickAndWaitForPageLoad(IElement element) {
-        element.click();
-        getBrowser().waitForPageToLoad();
     }
 
     protected Browser getBrowser() {

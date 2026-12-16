@@ -28,6 +28,6 @@ public class FileUploadPage extends BasePage {
     }
 
     public void clickUpload() {
-        clickAndWaitForPageLoad(btnUpload);
+        btnUpload.click();
     }
 }
