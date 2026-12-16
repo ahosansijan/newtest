@@ -3,10 +3,6 @@ package com.theinternet.pages;
 import aquality.selenium.elements.interfaces.ILabel;
 import org.openqa.selenium.By;
 
-/**
- * Base for the Form Authentication pages (login and secure area), which both show a flash message.
- * Errors are rendered red (class "error"), successes green (class "success").
- */
 public abstract class BaseAuthenticationPage extends BasePage {
 
     private static final By FLASH_MESSAGE_LOCATOR = By.id("flash");

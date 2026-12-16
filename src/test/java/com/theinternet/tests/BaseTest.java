@@ -18,9 +18,6 @@ public abstract class BaseTest {
         AqualityServices.getBrowser().maximize();
     }
 
-    /**
-     * Logs the start of the next test step; steps are numbered automatically.
-     */
     protected void logStep(String description) {
         stepNumber++;
         AqualityServices.getLogger().info("========== Step %d: %s ==========".formatted(stepNumber, description));

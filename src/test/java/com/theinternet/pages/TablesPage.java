@@ -8,9 +8,6 @@ import org.openqa.selenium.By;
 
 import java.util.List;
 
-/**
- * Data Tables page. Works with table "Example 1" (id = table1).
- */
 public class TablesPage extends BasePage {
 
     private static final String TABLE_XPATH = "//table[@id='table1']";
@@ -19,9 +16,6 @@ public class TablesPage extends BasePage {
     private static final String COLUMN_CELLS_XPATH_TEMPLATE = TABLE_XPATH + "/tbody/tr/td[%d]";
     private static final String CELL_IN_ROW_XPATH_TEMPLATE = TABLE_XPATH + "/tbody/tr[normalize-space(td[%d])='%s']/td[%d]";
 
-    /**
-     * Column headers never change, so they are read once per page object.
-     */
     private List<String> headers;
 
     public TablesPage() {
@@ -33,9 +27,6 @@ public class TablesPage extends BasePage {
         return PagePath.TABLES;
     }
 
-    /**
-     * Returns the value of {@code targetColumn} in the row where {@code keyColumn} equals {@code keyValue}.
-     */
     public String getCellValue(TableColumn keyColumn, String keyValue, TableColumn targetColumn) {
         String xpath = CELL_IN_ROW_XPATH_TEMPLATE.formatted(getColumnIndex(keyColumn), keyValue, getColumnIndex(targetColumn));
         return getElementFactory().getLabel(By.xpath(xpath),

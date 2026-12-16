@@ -39,9 +39,6 @@ public class JavaScriptAlertsPage extends BasePage {
         btnJsPrompt.click();
     }
 
-    /**
-     * Waits for a JS dialog (alert / confirm / prompt) and returns its text.
-     */
     public String getDialogText() {
         return waitForDialog().getText();
     }

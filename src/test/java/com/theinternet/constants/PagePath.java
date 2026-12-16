@@ -2,9 +2,6 @@ package com.theinternet.constants;
 
 import lombok.Getter;
 
-/**
- * Paths of the pages, relative to the base URL from the environment config.
- */
 @Getter
 public enum PagePath {
     MAIN(""),

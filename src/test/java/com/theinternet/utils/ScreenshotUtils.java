@@ -11,10 +11,6 @@ import java.nio.file.Paths;
 import java.time.LocalDateTime;
 import java.time.format.DateTimeFormatter;
 
-/**
- * Saves screenshots of the current browser page.
- * The folder is target/screenshots by default and can be changed with -DscreenshotsDir=...
- */
 @UtilityClass
 public class ScreenshotUtils {
     private final String SCREENSHOTS_DIR_PROPERTY = "screenshotsDir";

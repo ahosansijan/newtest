@@ -6,9 +6,6 @@ import com.theinternet.pages.frames.TopFrame;
 import com.theinternet.utils.FrameHelper;
 import org.openqa.selenium.By;
 
-/**
- * Page with nested frames: "frame-top" (left / middle / right) and "frame-bottom".
- */
 public class NestedFramesPage extends BasePage {
 
     private static final By TOP_FRAME_LOCATOR = By.name("frame-top");

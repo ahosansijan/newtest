@@ -32,23 +32,14 @@ public class LoginSteps extends BaseSteps {
         Assert.assertTrue(secureAreaPage.waitForLogoutLinkDisplayed(), "'Logout' link is not visible");
     }
 
-    /**
-     * Red flash message on the login page.
-     */
     public void assertErrorMessageIsDisplayed(String expectedText) {
         assertFlashText(loginPage, expectedText);
     }
 
-    /**
-     * Green flash message on the secure area page.
-     */
     public void assertSecureAreaSuccessMessageIsDisplayed(String expectedText) {
         assertFlashText(secureAreaPage, expectedText);
     }
 
-    /**
-     * Green flash message on the login page (e.g. after logout).
-     */
     public void assertLoginPageSuccessMessageIsDisplayed(String expectedText) {
         assertFlashText(loginPage, expectedText);
     }

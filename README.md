@@ -20,7 +20,8 @@ src/test/java/com/theinternet
 │   └── components/ Reusable parts of pages (ExampleHeading)
 ├── steps/          Steps classes: business actions + assertions on top of page objects
 ├── tests/          BaseTest (browser teardown, failure screenshot) and TheInternetUiTest
-└── utils/          JsonUtils (Gson), EnvDataReader, TestDataReader, ResourceUtils, ScreenshotUtils, BrowserTabs
+└── utils/          JsonUtils (Gson), EnvDataReader, TestDataReader, ResourceUtils, ScreenshotUtils, BrowserTabs,
+                    FrameHelper, DragAndDropUtils
 src/test/resources
 ├── env.json                  Which environment to use, e.g. {"env": "prod"}
 ├── environment/prod.json     Environment config: base url
@@ -29,8 +30,7 @@ src/test/resources
 ├── testdata/test_upload.txt  File uploaded in step 19
 ├── settings.json             Aquality settings (Chrome, headed)
 ├── settings.headless.json    Same, but headless 1920x1080 (for CI)
-├── testng.xml                Suite
-└── js/dragAndDrop.js         HTML5 drag-and-drop simulation (step 16)
+└── testng.xml                Suite
 ```
 
 ## Configuration and test data
@@ -62,8 +62,8 @@ Results: `target/surefire-reports`. Screenshots (step 20, and any failure): `tar
 - Chrome's password manager / leaked-password bubble is disabled in `settings.json`
   (`credentials_enable_service`, `profile.password_manager_*`). Otherwise the bubble shown after
   logging in with `tomsmith / SuperSecretPassword!` swallows clicks, and "Logout" (step 4) does nothing.
-- Step 16: the page uses HTML5 drag-and-drop, which Selenium's Actions API cannot trigger in
-  Chromium, so the drag events are dispatched with JavaScript (`js/dragAndDrop.js`).
-- Step 13: Aquality has no frame API, so `NestedFramesPage` switches frames with the WebDriver
-  and always returns to the main document.
+- Step 16: the HTML5 drag-and-drop is performed with real mouse events through Selenium's Actions API
+  (`DragAndDropUtils`), sent as one gesture so the browser does not cancel the drag.
+- Step 13: Aquality has no frame API, so `FrameHelper` switches frames with the WebDriver
+  and the steps always return to the main document.
 - Step 20: an image is considered broken when the browser could not load it (`naturalWidth == 0`).

@@ -31,9 +31,6 @@ public class AddRemoveElementsPage extends BasePage {
         return getDeleteButtons().size();
     }
 
-    /**
-     * Clicks the first "Delete" button on the page. Fails with a descriptive error if there is none.
-     */
     public void deleteFirstElement() {
         getDeleteButtons().get(0).click();
     }

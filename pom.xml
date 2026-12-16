@@ -24,7 +24,6 @@
     </properties>
 
     <dependencies>
-        <!-- Aquality Selenium framework: https://github.com/aquality-automation/aquality-selenium-java -->
         <dependency>
             <groupId>com.github.aquality-automation</groupId>
             <artifactId>aquality-selenium</artifactId>

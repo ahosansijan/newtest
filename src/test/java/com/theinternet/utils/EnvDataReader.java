@@ -4,10 +4,6 @@ import com.theinternet.models.Env;
 import com.theinternet.models.EnvData;
 import lombok.experimental.UtilityClass;
 
-/**
- * Reads the current environment name from env.json (overridable with -Denv=...)
- * and its config from environment/&lt;env&gt;.json. The config is read once and cached.
- */
 @UtilityClass
 public class EnvDataReader {
     private final String ENV_FILE = "env.json";

@@ -4,9 +4,6 @@ import aquality.selenium.forms.Form;
 import com.theinternet.utils.FrameHelper;
 import org.openqa.selenium.By;
 
-/**
- * "frame-top" of the Nested Frames page: a frameset with the left, middle and right frames.
- */
 public class TopFrame extends Form {
 
     private static final By MIDDLE_FRAME_LOCATOR = By.name("frame-middle");

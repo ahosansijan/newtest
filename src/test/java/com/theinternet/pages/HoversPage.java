@@ -20,9 +20,6 @@ public class HoversPage extends BasePage {
         return PagePath.HOVERS;
     }
 
-    /**
-     * @param number 1-based number of the avatar.
-     */
     public void hoverOverAvatar(int number) {
         getElementFactory().getLabel(By.xpath(figure(number) + "/img"), "Avatar " + number)
                 .getMouseActions().moveMouseToElement();

@@ -22,6 +22,6 @@ public class SecureAreaPage extends BaseAuthenticationPage {
     }
 
     public void clickLogout() {
-       lnkLogout.click();
+        lnkLogout.click();
     }
 }

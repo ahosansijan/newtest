@@ -24,16 +24,10 @@ public class DragAndDropPage extends BasePage {
         return PagePath.DRAG_AND_DROP;
     }
 
-    /**
-     * Drags block A onto block B with real mouse actions.
-     */
     public void dragBlockAToBlockB() {
         DragAndDropUtils.dragAndDrop(lblBlockA.getElement(), lblBlockB.getElement());
     }
 
-    /**
-     * @return block texts in the order they are shown on the page (left to right).
-     */
     public List<String> getBlockTexts() {
         return getElementFactory().<ILabel>findElements(BLOCK_HEADERS_LOCATOR, "Block header", ElementType.LABEL)
                 .stream().map(ILabel::getText).toList();

@@ -11,18 +11,12 @@ public class JavaScriptAlertsSteps extends BaseSteps {
         openPage(javaScriptAlertsPage);
     }
 
-    /**
-     * Opens the JS Alert, checks its text while it is shown, and accepts it.
-     */
     public void acceptJsAlertWithText(String expectedAlertText) {
         javaScriptAlertsPage.clickJsAlert();
         Assert.assertEquals(javaScriptAlertsPage.getDialogText(), expectedAlertText, "Unexpected JS Alert text");
         javaScriptAlertsPage.acceptDialog();
     }
 
-    /**
-     * Opens the JS Confirm, checks its text while it is shown, and cancels it.
-     */
     public void dismissJsConfirmWithText(String expectedConfirmText) {
         javaScriptAlertsPage.clickJsConfirm();
         Assert.assertEquals(javaScriptAlertsPage.getDialogText(), expectedConfirmText, "Unexpected JS Confirm text");

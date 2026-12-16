@@ -17,16 +17,10 @@ public class CheckboxesPage extends BasePage {
         return PagePath.CHECKBOXES;
     }
 
-    /**
-     * @param number 1-based number of the checkbox.
-     */
     public boolean isCheckboxChecked(int number) {
         return getCheckbox(number).isChecked();
     }
 
-    /**
-     * @param number 1-based number of the checkbox.
-     */
     public void clickCheckbox(int number) {
         getCheckbox(number).click();
     }

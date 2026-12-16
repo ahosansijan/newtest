@@ -2,9 +2,6 @@ package com.theinternet.constants;
 
 import lombok.Getter;
 
-/**
- * Column headers of the tables on the Data Tables page.
- */
 @Getter
 public enum TableColumn {
     LAST_NAME("Last Name"),

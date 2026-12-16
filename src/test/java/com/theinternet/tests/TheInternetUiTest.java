@@ -26,11 +26,6 @@ import org.testng.annotations.Test;
 
 import java.nio.file.Path;
 
-/**
- * Test Assignment: UI Automation (steps 1-20).
- * The host comes from env.json / environment/&lt;env&gt;.json, test data from testdata/*.json.
- * The steps run in one test, in the order of the assignment; each private method covers one page.
- */
 public class TheInternetUiTest extends BaseTest {
 
     private final MainPageSteps mainPageSteps = new MainPageSteps();

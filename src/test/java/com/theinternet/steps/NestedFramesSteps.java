@@ -5,9 +5,6 @@ import com.theinternet.pages.frames.BottomFrame;
 import com.theinternet.pages.frames.MiddleFrame;
 import org.testng.Assert;
 
-/**
- * Each check switches into its frame and always returns to the main document, even if it fails.
- */
 public class NestedFramesSteps extends BaseSteps {
 
     private final NestedFramesPage nestedFramesPage = new NestedFramesPage();

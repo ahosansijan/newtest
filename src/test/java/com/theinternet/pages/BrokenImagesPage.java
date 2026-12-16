@@ -28,15 +28,11 @@ public class BrokenImagesPage extends BasePage {
         return getImages().size();
     }
 
-    /**
-     * An image is broken when the browser could not load it: its naturalWidth is 0.
-     */
     public int getBrokenImagesCount() {
         return (int) getImages().stream().filter(this::isBroken).count();
     }
 
     private List<ILabel> getImages() {
-        // Broken images can have zero size, so they are looked up regardless of visibility
         return getElementFactory().findElements(IMAGES_LOCATOR, "Image", ElementType.LABEL,
                 ElementsCount.ANY, ElementState.EXISTS_IN_ANY_STATE);
     }

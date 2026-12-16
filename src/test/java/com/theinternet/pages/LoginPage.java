@@ -28,14 +28,6 @@ public class LoginPage extends BaseAuthenticationPage {
         txbPassword.clearAndTypeSecret(password);
     }
 
-    public String getUsernameValue() {
-        return txbUsername.getValue();
-    }
-
-    public String getPasswordValue() {
-        return txbPassword.getValue();
-    }
-
     public void clickLogin() {
         btnLogin.click();
     }

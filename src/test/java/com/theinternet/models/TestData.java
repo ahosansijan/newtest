@@ -6,9 +6,6 @@ import org.openqa.selenium.Keys;
 
 import java.util.List;
 
-/**
- * Test data and expected results of the UI test case, read from testdata/testData.json.
- */
 @Getter
 public class TestData {
     private MainPageData mainPage;

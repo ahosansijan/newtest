@@ -20,9 +20,6 @@ public class TestDataReader {
         return JsonUtils.deserializeJson(TEST_DATA_FILE, TestData.class);
     }
 
-    /**
-     * @return absolute path of a file stored in the testdata folder.
-     */
     public Path getTestDataFile(String fileName) {
         return ResourceUtils.getResourceFile(TEST_DATA_PATH + fileName);
     }

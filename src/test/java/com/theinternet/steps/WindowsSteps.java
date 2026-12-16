@@ -16,11 +16,6 @@ public class WindowsSteps extends BaseSteps {
         openPage(windowsPage);
     }
 
-    /**
-     * Opens the new window link and switches to the tab it opens.
-     *
-     * @return handle of the original tab, to return to it later.
-     */
     public String openNewTabAndSwitchToIt() {
         String originalTabHandle = BrowserTabs.getCurrentHandle();
         int tabsBefore = BrowserTabs.getCount();

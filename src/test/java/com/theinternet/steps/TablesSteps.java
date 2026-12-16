@@ -27,9 +27,6 @@ public class TablesSteps extends BaseSteps {
         tablesPage.clickColumnHeader(column);
     }
 
-    /**
-     * Checks that the column is in alphabetical order and has exactly the expected values.
-     */
     public void assertColumnValuesSorted(TableColumn column, List<String> expectedValues) {
         List<String> actualValues = tablesPage.getColumnValues(column);
         List<String> sortedValues = actualValues.stream().sorted(String.CASE_INSENSITIVE_ORDER).toList();

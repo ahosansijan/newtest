@@ -8,9 +8,6 @@ import java.net.URL;
 import java.nio.file.Path;
 import java.nio.file.Paths;
 
-/**
- * Loads files from the test classpath (src/test/resources), independent of the working directory.
- */
 @UtilityClass
 public class ResourceUtils {
 
@@ -22,9 +19,6 @@ public class ResourceUtils {
         return stream;
     }
 
-    /**
-     * @return absolute path of a resource file, e.g. to upload it through a file input.
-     */
     public Path getResourceFile(String resourcePath) {
         URL url = ResourceUtils.class.getClassLoader().getResource(resourcePath);
         if (url == null) {

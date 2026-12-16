@@ -5,9 +5,6 @@ import aquality.selenium.elements.interfaces.ILabel;
 import com.theinternet.constants.PagePath;
 import org.openqa.selenium.By;
 
-/**
- * Dynamic Loading, Example 1: element on page that is hidden.
- */
 public class DynamicLoadingPage extends BasePage {
 
     private static final By START_SECTION_LOCATOR = By.id("start");

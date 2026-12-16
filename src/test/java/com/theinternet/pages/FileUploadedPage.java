@@ -4,9 +4,6 @@ import com.theinternet.constants.PagePath;
 import com.theinternet.pages.components.ExampleHeading;
 import org.openqa.selenium.By;
 
-/**
- * Result page shown after a file is uploaded. It has the same path as the upload page.
- */
 public class FileUploadedPage extends BasePage {
 
     private final ExampleHeading heading = new ExampleHeading();
